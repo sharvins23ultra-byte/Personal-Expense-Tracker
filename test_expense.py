@@ -1,5 +1,5 @@
 import pytest
-from app.expense import Expense
+from expense import Expense
 
 
 def test_valid_expense():
